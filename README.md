@@ -86,7 +86,3 @@ Backend Developer (Java + Spring Boot + PostgreSQL)
 www.linkedin.com/in/rohith-h-723145295 
 ## 🖥️ GitHub : 
 https://github.com/Rohith-Parambath
-
-
-💼 LinkedIn : www.linkedin.com/in/rohith-h-723145295
-🖥️ GitHub : https://github.com/Rohith-Parambath
