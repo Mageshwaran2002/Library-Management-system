@@ -78,11 +78,11 @@ src/main/java/com/example/library
 - Unit & Integration testing with JUnit and Mockito.
 
 # Author 
-Rohith H MCA (2023–2025)
+MAGESHWARAN S MCA (2023–2025)
 
 Backend Developer (Java + Spring Boot + PostgreSQL)
 
 ## 💼 LinkedIn : 
-www.linkedin.com/in/rohith-h-723145295 
+www.linkedin.com/in/magesh-waran-51656b334
 ## 🖥️ GitHub : 
-https://github.com/Rohith-Parambath
+https://github.com/Mageshwaran2002
